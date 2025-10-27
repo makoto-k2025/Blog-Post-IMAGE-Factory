@@ -1,0 +1,5 @@
+{
+  "name": "Blog Post Image Factory",
+  "description": "An AI-powered tool to generate and edit all the images you need for a blog post—from covers to diagrams—based on the article's content. Refine any image with simple text commands.",
+  "requestFramePermissions": []
+}
